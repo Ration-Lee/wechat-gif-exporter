@@ -1,0 +1,15 @@
+/bin/
+/obj/
+.vs/
+*.user
+*.suo
+*.pdb
+*.exe
+*.zip
+*.gif
+*.part
+*.log
+/导出的表情/
+Thumbs.db
+Desktop.ini
+.env*
